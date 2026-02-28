@@ -1,0 +1,23 @@
+{
+  "name": "modularization-example",
+  "version": "1.0.0",
+  "description": "模块化示例项目",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "http://111.229.13.202:8099/liuhuan/fastui.git"
+  },
+  "keywords": [],
+  "author": "stars",
+  "license": "ISC",
+  "dependencies": {
+    "@hyoga/uni-socket.io": "^3.0.4",
+    "jweixin-module": "^1.6.0",
+    "spark-md5": "^3.0.2",
+    "uview-ui": "^2.0.38",
+    "vue-i18n": "^8.22.2"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^2.0.20"
+  }
+}

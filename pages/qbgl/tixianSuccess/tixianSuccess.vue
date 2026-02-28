@@ -1,0 +1,129 @@
+<template>
+    <page-body   >
+        <view class="page" >
+    <view class="flex flex-wrap align-center justify-between benben-position-layout flex tixianSuccess_flex_0_ijjj"    :style="{height:(88+StatusBarRpx)+'rpx',paddingTop:StatusBarRpx+'rpx', }">
+            <view   class='flex flex-wrap align-center tixianSuccess_fd0_0_ijjj'   @tap.stop="handleJumpDiy" data-type="back" data-url="1"   >
+        <image class='tixianSuccess_fd0_0_c0_ijjj'  mode="aspectFit"  :src='STATIC_URL+"39.png"'></image>
+</view>
+<text class='tixianSuccess_fd0_1_ijjj'  >{{$t('支付结果')}}</text>
+    <view   class='flex flex-wrap align-center tixianSuccess_fd0_0_ijjj'      >
+        </view>
+
+        </view>
+<view :style="{height: (88+StatusBarRpx)+'rpx'}"  ></view>
+<!---flex布局flex布局开始-->
+ <view class="flex flex-direction flex-wrap align-center benben-flex-layout"    >
+        <image class='tixianSuccess_fd1_0_ijjj'  mode="aspectFit"  :src='STATIC_URL+"359.png"'></image>
+<text class='tixianSuccess_fd1_1_ijjj'  >{{$t('申请已提交')}}</text>
+    <view   class='flex flex-wrap align-center'      >
+        <text class='tixianSuccess_fd1_2_c0_ijjj'  >{{$t('提现申请已提交，等待平台审核通过打款')}}</text>
+</view>
+<button class='tixianSuccess_fd1_3_ijjj'  @tap.stop="handleJumpDiy" data-type="redirectTo" :data-url="`/pages/qbgl/myShouyi/myShouyi`"  >{{$t('返回钱包')}}</button>
+</view>
+        
+<!---flex布局flex布局结束-->
+    
+    
+        </view>
+    </page-body>
+</template>
+<script>
+    import {validate} from '@/common/utils/validate.js'
+    
+    export default {
+        components:{},
+        
+        
+        data(){
+			return {"order_sn":"GD20230625191945142064",/** order_type【支付类型: 3 普通订单 5 拼团订单 6 秒杀订单】
+*   pay_time【支付时间】
+*   pay_type【支付方式】 **/ "paymentResults":{"pay_type":"","pay_time":"","order_type":""},"money":""};
+		},
+		computed:{
+            
+		},
+		watch:{},
+		onLoad(options){
+            let {order_sn,money}=options
+if (order_sn !== undefined) this.order_sn = order_sn
+if (money !== undefined) this.money = money
+this.paymentResultsFunc()
+		},
+        onUnload() {
+                
+        },
+		onReady(){
+            
+		},
+		onShow(){
+            
+		},
+		onHide(){
+            
+            
+		},
+		onResize(){
+            
+		},
+		onPullDownRefresh(){
+            
+		},
+		onReachBottom(e){
+            
+		},
+		onPageScroll(e){
+            
+		},
+		methods:{
+            
+            
+                            //支付结果
+                async paymentResultsFunc(){
+                        //请求方法
+    //数据验证
+    
+    
+  let datapaymentResults = await this.$api.post(global.apiUrls.post64215178a23ec, {
+    order_sn:this.order_sn
+  });
+  
+  if (datapaymentResults.data.code != 1) {
+    this.$message.info(datapaymentResults.data.msg);
+    return
+  } 
+  let infopaymentResults = datapaymentResults.data;
+  this.paymentResults = infopaymentResults.data
+  
+                }
+		}
+    };
+</script> 
+<style lang="scss" scoped>
+           .page{
+            width: 100vw;
+            overflow-x: hidden;
+            min-height: calc(100vh - var(--benben-window-bottom,0px));
+            background:#fff;background-size: 100% auto;
+            .tixianSuccess_fd1_0_ijjj{
+        width:250rpx;height:180rpx;border-radius:0rpx 0rpx 0rpx 0rpx;margin:225rpx 0rpx 0rpx 0rpx;
+    }
+    .tixianSuccess_fd1_1_ijjj{
+        color:#333333;font-size:32rpx;font-weight:600;line-height:45rpx;margin:40rpx 0rpx 30rpx 0rpx;
+    }
+    .tixianSuccess_fd1_2_c0_ijjj{
+        color:#666666;font-size:28rpx;font-weight:400;line-height:40rpx;margin:0rpx 10rpx 0rpx 0rpx;
+    }
+    .tixianSuccess_fd1_3_ijjj{
+        border-radius:44rpx 44rpx 44rpx 44rpx;font-size:28rpx;background:#FFFFFF;color:#1B8BFA;width:320rpx;height:72rpx;border:1px solid rgba(27, 130, 244, 1);line-height:72rpx;margin:96rpx 0rpx 0rpx 0rpx;font-weight:500;
+    }
+    .tixianSuccess_flex_0_ijjj{
+        width:750rpx;height:88rpx;overflow:hidden;z-index:10;top:0rpx;background:#fff;background-size:100% auto !important;
+        .tixianSuccess_fd0_1_ijjj{
+        color:#333333;font-size:36rpx;font-weight:500;line-height:50rpx;
+    }}
+    .tixianSuccess_fd0_0_ijjj{
+        width:100rpx;height:88rpx;
+        .tixianSuccess_fd0_0_c0_ijjj{
+        width:20rpx;height:36rpx;border-radius:0rpx 0rpx 0rpx 0rpx;margin:0rpx 0rpx 0rpx 32rpx;
+    }}}
+</style>

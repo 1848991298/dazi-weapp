@@ -1,0 +1,1340 @@
+
+{
+  "pages": [{
+    "path": "pages/tabBar/homepage/homepage",
+    "style": {
+      "navigationBarTitleText": "首页",
+      "enablePullDownRefresh": true,
+      "navigationBarTextStyle": "black",
+      "navigationStyle": "custom",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  }, {
+    "path": "pages/tabBar/mine/mine",
+    "style": {
+      "navigationBarTitleText": "我的",
+      "enablePullDownRefresh": false,
+      "navigationBarTextStyle": "black",
+      "navigationStyle": "custom",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  }, {
+    "path": "pages/tabBar/myNews/myNews",
+    "style": {
+      "navigationBarTitleText": "消息",
+      "enablePullDownRefresh": true,
+      "navigationBarTextStyle": "black",
+      "navigationStyle": "custom",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  }, {
+    "path": "pages/tabBar/myOrder/myOrder",
+    "style": {
+      "navigationBarTitleText": "订单",
+      "enablePullDownRefresh": false,
+      "navigationBarTextStyle": "black",
+      "navigationStyle": "custom",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  }, {
+    "path": "pages/tabBar/passwordLogin1682327457/passwordLogin1682327457",
+    "style": {
+      "navigationBarTitleText": "密码登录",
+      "enablePullDownRefresh": false,
+      "navigationBarTextStyle": "black",
+      "navigationStyle": "custom",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  }],
+  "subPackages": [{
+		"root": "pages/addressBook/components",
+		"pages": [{
+				"path": "newFirends/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "addfirends/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "videoPlay/index",
+				"style": {
+					"navigationBarTitleText": "视频播放"
+				}
+			},
+			{
+				"path": "intoGroup/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatGroup/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "searchMessageHL/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chooseTurnUser/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "updateGroupImg/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "groupCodePage/index",
+				"style": {
+					"navigationBarTitleText": "加入群聊",
+					"navigationBarTextStyle": "black",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "payPwdSetEnter/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "payPwdSet/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "payPwdForget/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "sysMessage/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "turnMoneyEnter/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "quickBaoList/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "tagsPage/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "addTags/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "addMembers/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "createdGroup/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatRealGroup/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"softinputMode": "adjustResize",
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "addGroupMembers/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatUserInfo/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "setRemark/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "moreInfo/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "giveUserTag/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatReal/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"softinputMode": "adjustResize",
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "groupPassMessage/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"softinputMode": "adjustResize",
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatInfo/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "turnMoney/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatGroupInfo/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "chatGroupUserList/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "updateUserName/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "groupContent/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "editGroupContent/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "groupMembersConfig/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "addFirendRemark/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "packMoney/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "payPwd/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			},
+			{
+				"path": "groupIndexList/index",
+				"style": {
+					"navigationStyle": "custom",
+					"disableScroll": false,
+					"enablePullDownRefresh": false,
+					"app-plus": {
+						"bounce": "none",
+						"scrollIndicator": "none",
+						"pullToRefresh": {
+							"support": false
+						}
+					}
+				}
+			}
+		]
+	}, {
+    "root": "pages/benben-built-in",
+    "pages": [{
+      "path": "playVideo/playVideo",
+      "style": {
+        "navigationBarTitleText": "视频播放页面",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "image-cropping/image-cropping",
+      "style": {
+        "navigationBarTitleText": "图片裁剪",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "image-sign/image-sign",
+      "style": {
+        "navigationBarTitleText": "签字版",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "web-view/web-view",
+      "style": {
+        "navigationBarTitleText": "",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/dazi",
+    "pages": [{
+      "path": "myNews/myNews",
+      "style": {
+        "navigationBarTitleText": "达人消息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "masterAce/masterAce",
+      "style": {
+        "navigationBarTitleText": "达人主页",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "addService/addService",
+      "style": {
+        "navigationBarTitleText": "添加服务",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "expertiseField/expertiseField",
+      "style": {
+        "navigationBarTitleText": "擅长领域",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "orderDetail/orderDetail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "orderList/orderList",
+      "style": {
+        "navigationBarTitleText": "订单",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "serviceGuanli/serviceGuanli",
+      "style": {
+        "navigationBarTitleText": "服务管理",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/dlzc",
+    "pages": [{
+      "path": "wechatLogin/wechatLogin",
+      "style": {
+        "navigationBarTitleText": "",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "phoneNumber/phoneNumber",
+      "style": {
+        "navigationBarTitleText": "绑定手机号",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "agreements/agreements",
+      "style": {
+        "navigationBarTitleText": "用户协议",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "privacyPolicy/privacyPolicy",
+      "style": {
+        "navigationBarTitleText": "隐私政策",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "verificationCodeLogin/verificationCodeLogin",
+      "style": {
+        "navigationBarTitleText": "验证码登录",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "wanshanziliao/wanshanziliao",
+      "style": {
+        "navigationBarTitleText": "完善资料",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/grzx",
+    "pages": [{
+      "path": "systermMessage/systermMessage",
+      "style": {
+        "navigationBarTitleText": "系统消息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "assessRating/assessRating",
+      "style": {
+        "navigationBarTitleText": "评价",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "editInfo/editInfo",
+      "style": {
+        "navigationBarTitleText": "编辑资料",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "myCollections/myCollections",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },  {
+      "path": "myAttention/myAttention",
+      "style": {
+        "navigationBarTitleText": "我的关注",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "newDetail/newDetail",
+      "style": {
+        "navigationBarTitleText": "消息详情",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "orderDetail/orderDetail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "orderMessages/orderMessages",
+      "style": {
+        "navigationBarTitleText": "订单消息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "personalData/personalData",
+      "style": {
+        "navigationBarTitleText": "个人资料",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "platformAnnouncement/platformAnnouncement",
+      "style": {
+        "navigationBarTitleText": "平台消息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "platformCustomerService/platformCustomerService",
+      "style": {
+        "navigationBarTitleText": "平台客服",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "share/share",
+      "style": {
+        "navigationBarTitleText": "分享",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/homePage",
+    "pages": [{
+      "path": "address/address-search",
+      "style": {
+        "navigationBarTitleText": "选择城市",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "allReviews/allReviews",
+      "style": {
+        "navigationBarTitleText": "全部评价",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "application/application",
+      "style": {
+        "navigationBarTitleText": "达人申请",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "authenticationInfo/authenticationInfo",
+      "style": {
+        "navigationBarTitleText": "认证信息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "hisVideo/hisVideo",
+      "style": {
+        "navigationBarTitleText": "他的视频",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "nowOrder/nowOrder",
+      "style": {
+        "navigationBarTitleText": "立即下单",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "picture/picture",
+      "style": {
+        "navigationBarTitleText": "他的相册",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "reportUser/reportUser",
+      "style": {
+        "navigationBarTitleText": "举报",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "searchQuery/searchQuery",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "searchResults/searchResults",
+      "style": {
+        "navigationBarTitleText": "搜索结果",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "userHomepage/userHomepage",
+      "style": {
+        "navigationBarTitleText": "用户主页",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/qbgl",
+    "pages": [{
+      "path": "amountFrozen/amountFrozen",
+      "style": {
+        "navigationBarTitleText": "冻结金额",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "application/application",
+      "style": {
+        "navigationBarTitleText": "提现申请提交",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "balanceDetail/balanceDetail",
+      "style": {
+        "navigationBarTitleText": "余额明细",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "bindAccount/bindAccount",
+      "style": {
+        "navigationBarTitleText": "绑定账户",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "bindAlipay/bindAlipay",
+      "style": {
+        "navigationBarTitleText": "绑定支付宝",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "bindBankCard/bindBankCard",
+      "style": {
+        "navigationBarTitleText": "绑定银行卡",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "bindWechat/bindWechat",
+      "style": {
+        "navigationBarTitleText": "绑定微信",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "myShouyi/myShouyi",
+      "style": {
+        "navigationBarTitleText": "我的收益",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "myWallet/myWallet",
+      "style": {
+        "navigationBarTitleText": "我的钱包",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "recharge/recharge",
+      "style": {
+        "navigationBarTitleText": "充值",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "rechargeSuccess/rechargeSuccess",
+      "style": {
+        "navigationBarTitleText": "充值成功",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "tixianSuccess/tixianSuccess",
+      "style": {
+        "navigationBarTitleText": "提现成功",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "withdrawalDetail/withdrawalDetail",
+      "style": {
+        "navigationBarTitleText": "提现明细",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "withdrawals/withdrawals",
+      "style": {
+        "navigationBarTitleText": "提现",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/xtsz1750323204",
+    "pages": [{
+      "path": "aboutUs/aboutUs",
+      "style": {
+        "navigationBarTitleText": "关于我们",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "agreements/agreements",
+      "style": {
+        "navigationBarTitleText": "证照信息",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },{
+      "path": "CancelAccount/CancelAccount",
+      "style": {
+        "navigationBarTitleText": "注销账号",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "againSetUpPayPwd/againSetUpPayPwd",
+      "style": {
+        "navigationBarTitleText": "新设支付密码",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "changePayPwd/changePayPwd",
+      "style": {
+        "navigationBarTitleText": "修改支付密码",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "changePayPwdMessageCode/changePayPwdMessageCode",
+      "style": {
+        "navigationBarTitleText": "改支付密-短信验证",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "changePayPwdOldCode/changePayPwdOldCode",
+      "style": {
+        "navigationBarTitleText": "改支付密-旧密码验证",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "confirmNewPayPwd/confirmNewPayPwd",
+      "style": {
+        "navigationBarTitleText": "确认新支付密码",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "feedBack/feedBack",
+      "style": {
+        "navigationBarTitleText": "意见反馈",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "feedBackDetail/feedBackDetail",
+      "style": {
+        "navigationBarTitleText": "反馈记录",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "logOutReason/logOutReason",
+      "style": {
+        "navigationBarTitleText": "注销账号原因",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "logOutRisk/logOutRisk",
+      "style": {
+        "navigationBarTitleText": "注销账号风险",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "logOutSubmit/logOutSubmit",
+      "style": {
+        "navigationBarTitleText": "注销账号提交",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "setting/setting",
+      "style": {
+        "navigationBarTitleText": "系统设置",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }, {
+    "root": "pages/zfmk",
+    "pages": [{
+      "path": "offerPay/offerPay",
+      "style": {
+        "navigationBarTitleText": "立即支付",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "paymentPass/paymentPass",
+      "style": {
+        "navigationBarTitleText": "首次支付设置支付密码",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "paymentPasswordAgain/paymentPasswordAgain",
+      "style": {
+        "navigationBarTitleText": "确定支付密码",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }, {
+      "path": "resultPayment/resultPayment",
+      "style": {
+        "navigationBarTitleText": "支付结果",
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }]
+  }],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#FFFFFF"
+  },
+  "tabBar": {
+    "backgroundColor": "#ffffff",
+    "color": "#333333",
+    "selectedColor": "#1B8BFA",
+    "list": [{
+      "visible": true,
+      "pagePath": "pages/tabBar/homepage/homepage",
+      "iconPath": "/static/tab/tab_diy0.png",
+      "selectedIconPath": "/static/tab/tab_diy0_active.png",
+      "text": "首页"
+    }, {
+      "visible": true,
+      "pagePath": "pages/tabBar/myNews/myNews",
+      "iconPath": "/static/tab/tab_diy1.png",
+      "selectedIconPath": "/static/tab/tab_diy1_active.png",
+      "text": "消息"
+    }, {
+      "visible": true,
+      "pagePath": "pages/tabBar/myOrder/myOrder",
+      "iconPath": "/static/tab/tab_diy2.png",
+      "selectedIconPath": "/static/tab/tab_diy2_active.png",
+      "text": "订单"
+    }, {
+      "visible": true,
+      "pagePath": "pages/tabBar/mine/mine",
+      "iconPath": "/static/tab/tab_diy3.png",
+      "selectedIconPath": "/static/tab/tab_diy3_active.png",
+      "text": "我的"
+    }]
+  }
+}
